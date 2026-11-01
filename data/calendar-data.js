@@ -1,5 +1,5 @@
 window.SNT_CALENDAR = {
-  "generatedAt": "2026-10-01T10:15:08.420Z",
+  "generatedAt": "2026-11-01T10:36:19.663Z",
   "years": [
     2026,
     2027
@@ -1847,52 +1847,52 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-01-01": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-02": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-03": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-04": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-05": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-06": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-07": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-08": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-09": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-10": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -1922,12 +1922,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-01-16": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-17": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -1957,12 +1957,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-01-23": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-24": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -1992,12 +1992,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-01-30": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-01-31": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2027,12 +2027,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-02-06": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-02-07": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2062,12 +2062,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-02-13": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-02-14": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2102,17 +2102,17 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-02-21": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-02-22": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-02-23": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2132,12 +2132,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-02-27": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-02-28": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2167,17 +2167,17 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-03-06": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-03-07": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-03-08": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2202,12 +2202,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-03-13": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-03-14": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2237,12 +2237,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-03-20": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-03-21": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2272,12 +2272,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-03-27": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-03-28": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2307,12 +2307,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-04-03": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-04-04": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2342,12 +2342,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-04-10": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-04-11": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2377,12 +2377,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-04-17": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-04-18": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2412,12 +2412,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-04-24": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-04-25": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2447,17 +2447,17 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-05-01": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-05-02": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-05-03": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2482,17 +2482,17 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-05-08": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-05-09": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-05-10": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2517,12 +2517,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-05-15": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-05-16": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2552,12 +2552,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-05-22": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-05-23": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2587,12 +2587,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-05-29": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-05-30": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2622,12 +2622,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-06-05": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-06-06": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2657,17 +2657,17 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-06-12": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-06-13": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-06-14": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2692,12 +2692,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-06-19": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-06-20": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2727,12 +2727,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-06-26": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-06-27": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2762,12 +2762,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-07-03": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-07-04": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2797,12 +2797,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-07-10": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-07-11": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2832,12 +2832,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-07-17": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-07-18": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2867,12 +2867,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-07-24": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-07-25": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2902,12 +2902,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-07-31": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-08-01": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2937,12 +2937,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-08-07": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-08-08": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -2972,12 +2972,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-08-14": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-08-15": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3007,12 +3007,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-08-21": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-08-22": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3042,12 +3042,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-08-28": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-08-29": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3080,12 +3080,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-09-04": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-09-05": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3115,12 +3115,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-09-11": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-09-12": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3150,12 +3150,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-09-18": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-09-19": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3185,12 +3185,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-09-25": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-09-26": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3220,12 +3220,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-10-02": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-10-03": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3255,12 +3255,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-10-09": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-10-10": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3290,12 +3290,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-10-16": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-10-17": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3325,12 +3325,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-10-23": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-10-24": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3360,12 +3360,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-10-30": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-10-31": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3385,12 +3385,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-11-04": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-11-05": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3403,7 +3403,7 @@ window.SNT_CALENDAR = {
       }
     },
     "2027-11-07": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3433,12 +3433,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-11-13": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-11-14": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3468,12 +3468,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-11-20": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-11-21": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3503,12 +3503,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-11-27": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-11-28": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3538,12 +3538,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-12-04": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-12-05": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3573,12 +3573,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-12-11": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-12-12": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3608,12 +3608,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-12-18": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-12-19": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3643,12 +3643,12 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-12-25": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
     "2027-12-26": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     },
@@ -3673,7 +3673,7 @@ window.SNT_CALENDAR = {
       "holiday": null
     },
     "2027-12-31": {
-      "isWorking": true,
+      "isWorking": false,
       "isShortened": false,
       "holiday": null
     }
