@@ -1,5 +1,5 @@
 window.SNT_CALENDAR = {
-  "generatedAt": "2026-11-01T10:36:19.663Z",
+  "generatedAt": "2026-12-01T21:25:16.011Z",
   "years": [
     2026,
     2027
